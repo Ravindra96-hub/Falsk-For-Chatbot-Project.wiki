@@ -7,9 +7,9 @@ This Approach document describes design goals and considerations, provides a hig
 
 
 
-Architecture Design
+**Architecture Design**
 
-Approach 1                  
+**Approach 1 **                 
 
 ![image](https://user-images.githubusercontent.com/59417200/196336276-cdddced3-9b35-4230-bac3-7108fbbe0e06.png)
 
